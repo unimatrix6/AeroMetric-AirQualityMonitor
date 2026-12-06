@@ -28,6 +28,12 @@ DIY air quality monitor built around an ESP32 and a Sensirion SEN54 sensor. The 
 Nodalia Cards is a Card Bundle for Homeassistant which offers a functional but clean look and introduces haptic feedback for Card interactions.
 Nodalia Cards is perfect for displaying live Values from the Aerometric Air Quality Monitor with Nodalias built in Air Quality card.
 
+### AIR Quality Card by [@KadenThomp36](https://github.com/KadenThomp36)
+
+<a href="https://github.com/KadenThomp36/air-quality-card">
+  <img src="https://raw.githubusercontent.com/KadenThomp36/air-quality-card/main/images/preview.png" alt="Air Quality Card" width="200">
+</a>
+This Card is Perfect if you want to display your sensors Data in the Standard HomeAssistant style. it gives you Graphs and gives Visual feedback based on WHO guidelines.
 
 
 ## 🛠️Materials
