@@ -33,6 +33,7 @@ Nodalia Cards is perfect for displaying live Values from the Aerometric Air Qual
 <a href="https://github.com/KadenThomp36/air-quality-card">
   <img src="https://raw.githubusercontent.com/KadenThomp36/air-quality-card/main/images/preview.png" alt="Air Quality Card" width="200">
 </a>
+
 This Card is Perfect if you want to display your sensors Data in the Standard HomeAssistant style. it gives you Graphs and gives Visual feedback based on WHO guidelines.
 
 
