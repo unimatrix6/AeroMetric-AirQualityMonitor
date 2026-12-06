@@ -92,6 +92,8 @@ You can always change the UI by making your own one and replacing the canvas_1 c
 - Measures air quality parameters using the SEN54 sensor
 - Displays readings on a color TFT screen
 - Runs on an ESP32 for Wi-Fi and embedded processing
+- Bluetooth proxy for adding BLE capabilities for HomeAssistant (may get removed later)
+
 
 ## Build Notes
 
