@@ -110,8 +110,5 @@ You can always change the UI by making your own one and replacing the canvas_1 c
 - ESP Home is used for Simple Smarthome integration.
 - DIY PCB using a Perfboard keeps the Build tidy and durable.
 
-## Sponsors
-Special thanks to [PCBWay](https://www.pcbway.com/) for sponsoring the PCB manufacturing for this project. Their support made it possible to prototype and test the hardware quickly.
-
 ## License
 Copyright (C) 2026 [unimatrix6]. Licensed under the GNU GPL v3.
