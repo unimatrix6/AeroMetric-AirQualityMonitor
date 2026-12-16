@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f97730a7-9510-4c8c-9340-e3a9e7b81597" alt="Aerometric logo" width="330">
-</p>
+  <img src="https://github.com/user-attachments/assets/283653aa-8a29-48b6-9714-b28e95ace5cd" alt="Aerometric-Blender-Model" width="600">
+  </p>
+
 
 > [!Note]
 > **PROJECT NOT FINISHED!**
@@ -9,13 +10,6 @@
 
 
 DIY air quality monitor built around an ESP32 and a Sensirion SEN54 sensor. The project is designed to display air quality data locally on a small color display and provide a simple, affordable platform for indoor air monitoring.
-
-
-## 🖼️Project images
-<p align="left">
-  <img src="https://github.com/user-attachments/assets/283653aa-8a29-48b6-9714-b28e95ace5cd" alt="Aerometric-Blender-Model" width="550">
-</p>
-
 
 ## 📊Recommended HA cards 
 
